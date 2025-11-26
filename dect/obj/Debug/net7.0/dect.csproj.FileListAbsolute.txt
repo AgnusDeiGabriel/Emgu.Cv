@@ -1,0 +1,5 @@
+C:\Users\Agnus Dei Gabriel\rev\dect\obj\Debug\net7.0\dect.csproj.AssemblyReference.cache
+C:\Users\Agnus Dei Gabriel\rev\dect\obj\Debug\net7.0\dect.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Agnus Dei Gabriel\rev\dect\obj\Debug\net7.0\dect.AssemblyInfoInputs.cache
+C:\Users\Agnus Dei Gabriel\rev\dect\obj\Debug\net7.0\dect.AssemblyInfo.cs
+C:\Users\Agnus Dei Gabriel\rev\dect\obj\Debug\net7.0\dect.csproj.CoreCompileInputs.cache
